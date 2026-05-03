@@ -7,5 +7,4 @@ This is a simple Python program that calculates a student's grade based on marks
 - Uses if-elif-else logic
 - Assigns grades (A, B, C, D)
 
-## 💻 Code
-```python
+
